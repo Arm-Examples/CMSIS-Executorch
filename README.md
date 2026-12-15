@@ -4,8 +4,8 @@
 [![Build and test Ethos-U55-128](https://github.com/Arm-Examples/CMSIS-Executorch/actions/workflows/test-cmsis-executorch-u55.yml/badge.svg)](https://github.com/Arm-Examples/CMSIS-Executorch/actions/workflows/test-cmsis-executorch-u55.yml)
 [![Test Python environment](https://github.com/Arm-Examples/CMSIS-Executorch/actions/workflows/test-python-environment.yml/badge.svg)](https://github.com/Arm-Examples/CMSIS-Executorch/actions/workflows/test-python-environment.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-green.svg)](LICENSE)
-[![CMSIS-Toolbox: 2.15](https://img.shields.io/badge/CMSIS--Toolbox-2.15-blue.svg)](https://open-cmsis-pack.github.io/cmsis-toolbox/)
-[![ExecuTorch: 1.5.1](https://img.shields.io/badge/ExecuTorch-1.5.1-blue.svg)](https://www.keil.arm.com/packs/executorch-pytorch/)
+[![CMSIS-Toolbox: 2.16](https://img.shields.io/badge/CMSIS--Toolbox-2.16-blue.svg)](https://open-cmsis-pack.github.io/cmsis-toolbox/)
+[![ExecuTorch: 1.6.0](https://img.shields.io/badge/ExecuTorch-1.6.0-blue.svg)](https://www.keil.arm.com/packs/executorch-pytorch/)
 
 This repository is a template for creating embedded applications that deploy
 and run an [ExecuTorch](https://github.com/pytorch/executorch) ML model on an Arm
@@ -17,7 +17,7 @@ Ethos-U NPU.
   pack provides Ethos-U drivers, configuration support, Corstone reference
   integrations and examples, and documentation for deploying ML models on
   Ethos-U.
-- The build process uses [CMSIS-Toolbox 2.15.0](https://open-cmsis-pack.github.io/cmsis-toolbox/)
+- The build process uses [CMSIS-Toolbox 2.16.0](https://open-cmsis-pack.github.io/cmsis-toolbox/)
   or higher.
 
 The template can be used for applications targeting any Ethos-U configuration;
